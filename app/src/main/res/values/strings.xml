@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Pluto</string>
+    <string name="start_url">https://tv-retro.kesseli83.workers.dev/?modo=pluto</string>
+</resources>
